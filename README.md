@@ -1,32 +1,28 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:00D4FF&height=230&section=header&text=Jyothirmai&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DREAM%20%7C%20CODE%20%7C%20INNOVATE&descSize=18&descAlignY=60" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A00F5,40:BD00FF,75:FF4DA6,100:00D4FF&height=250&section=header&text=Jyothirmai%20%F0%9F%92%9C&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CREATIVITY%20%E2%80%A2%20TECHNOLOGY%20%E2%80%A2%20INNOVATION&descSize=15&descAlignY=60" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=E879F9&center=true&vCenter=true&width=600&lines=Hey+There!+I'm+Jyothirmai+%F0%9F%91%8B;AI+%26+ML+Student+%F0%9F%A4%96;Future+AI%2FML+Developer+%F0%9F%9A%80;Dreaming+Big+%7C+Learning+Every+Day" />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=22&pause=1000&color=E879F9&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Jyothirmai+%F0%9F%91%8B;Artificial+Intelligence+%26+ML+Student;Aspiring+AI%2FML+Developer+%F0%9F%A4%96;Dream+Big.+Learn+More.+Create+Magic.+%E2%9C%A8"/>
 
-### 🌷 B.Tech | Artificial Intelligence & Machine Learning
+### 🌷 B.Tech Artificial Intelligence & Machine Learning
 
-*Turning imagination into innovation, one line of code at a time.*
-
-<img src="https://img.shields.io/badge/STATUS-Always%20Learning-ff69b4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FOCUS-AI%20%26%20ML-8A2BE2?style=for-the-badge"/>
+*Exploring the future through creativity, curiosity and technology.*
 
 </div>
 
 ---
 
-## 💜 ABOUT ME
+## 💜 ✨ ABOUT ME
 
-- 🎓 B.Tech Artificial Intelligence & Machine Learning Student.
-- 🤖 Passionate about Artificial Intelligence.
-- 💻 Exploring programming and development.
-- 🌱 Learning something new every day.
-- ✨ Creative thinker and technology enthusiast.
-- 🚀 Dreaming of building something amazing!
+- 🎓 I am an AIML student.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 💻 Learning programming and developing new skills.
+- 🌱 Always ready to learn and explore new technologies.
+- 🚀 Dreaming of creating innovative projects.
 
 ---
 
-## 🌈 MY TECH UNIVERSE
+## 🌈 TECHNICAL SKILLS
 
 <div align="center">
 
@@ -34,54 +30,56 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MACHINE_LEARNING-FF1493?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-FF1493?style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 🚀 MY DREAMS & GOALS
+## 🚀 MY GOALS
 
-| 🌟 Dream | ✨ Mission |
+| 🌟 Goals | 💫 My Mission |
 |---|---|
-| 🤖 AI Developer | Explore Artificial Intelligence |
-| 🧠 ML Explorer | Understand Machine Learning |
+| 🤖 AI Developer | Explore AI technologies |
+| 🧠 ML Explorer | Learn Machine Learning |
 | 💻 Programmer | Improve coding skills |
-| 🚀 Creator | Build amazing projects |
+| 🌈 Creator | Build innovative projects |
 
 ---
 
-## 📊 GITHUB UNIVERSE
+## 🎨 MY CREATIVE SPACE
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=jyothirmai2619&show_icons=true&theme=tokyonight&hide_border=true" width="95%"/>
+<img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="280"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=jyothirmai2619&theme=tokyonight&hide_border=true" width="95%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jyothirmai2619&layout=compact&theme=tokyonight&hide_border=true" width="80%"/>
+### ✨ Think Creative. Code Smart. Inspire Others. ✨
 
 </div>
 
 ---
 
-## 💌 LET'S CONNECT
+## 💌 FIND ME HERE
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/jyothirmai-rachabathuni-34a98441a/">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
+<br/><br/>
 
 <a href="mailto:jyothirmai2619@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
+<br/><br/>
+
 <a href="https://github.com/jyothirmai2619">
-<img src="https://img.shields.io/badge/GITHUB-Follow-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -90,10 +88,10 @@
 
 <div align="center">
 
-### 🌌 DREAM BIG. CODE BIGGER. SHINE BRIGHTER. ✨
+### 💖 THANK YOU FOR VISITING MY PROFILE!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:00D4FF&height=130&section=footer"/>
+*Every great idea begins with a little imagination.*
 
-**Thanks for visiting my profile! 💜**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A00F5,40:BD00FF,75:FF4DA6,100:00D4FF&height=130&section=footer" width="100%"/>
 
 </div>
